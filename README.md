@@ -1,62 +1,28 @@
-# 🚀 Ayushmaan Singh - Developer Portfolio
+# FUTURE_FS_01
 
-A modern, responsive developer portfolio built using **React + Vite** to showcase my projects, internships, technical skills, achievements, and contact information.
+## Future Interns – Full Stack Web Development Task 1
 
----
+### Personal Professional Portfolio Website
 
-## ✨ Features
+This repository contains my submission for Future Interns Task 1.
 
-- Modern Responsive UI
-- React + Vite
-- About Me
-- Technical Skills
+### Tech Stack
+
+- React.js
+- Vite
+- CSS3
+- JavaScript
+
+### Features
+
+- Responsive Portfolio
+- About Section
+- Skills Section
+- Projects Showcase
 - Experience Timeline
-- Featured Projects
-- Achievements
 - Contact Section
 - Resume Download
 
----
-
-## 🛠 Tech Stack
-
-- React.js
-- JavaScript
-- CSS3
-- Vite
-- HTML5
-
----
-
-## 📂 Installation
-
-```bash
-git clone https://github.com/Immortal0411/FUTURE_FS_01.git
-
-cd FUTURE_FS_01
-
-npm install
-
-npm run dev
-```
-
----
-
-## 📌 Future Interns Task
-
-Task 1 – Build a Personal Professional Portfolio Website
-
----
-
-## 👨‍💻 Author
+### Author
 
 Ayushmaan Singh
-
-GitHub:
-https://github.com/Immortal0411
-
-LinkedIn:
-(Add your LinkedIn URL)
-
-Email:
-sgh.aayush@gmail.com
