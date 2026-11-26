@@ -34,7 +34,10 @@ return(
 
 <p>
   <strong>Email</strong><br />
-  <a href="mailto:sgh.aayush@gmail.com">
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=sgh.aayush@gmail.com"
+     target="_blank"
+     rel="noopener noreferrer"
+  >
     sgh.aayush@gmail.com
   </a>
 </p>
