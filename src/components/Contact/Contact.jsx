@@ -32,6 +32,13 @@ return(
   </a>
 </p>
 
+<p>
+  <strong>Email</strong><br />
+  <a href="mailto:sgh.aayush@gmail.com">
+    sgh.aayush@gmail.com
+  </a>
+</p>
+  
 </div>
 
 </section>
